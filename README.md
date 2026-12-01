@@ -1,3 +1,5 @@
+<img width="823" height="622" alt="Minishell" src="https://github.com/user-attachments/assets/e603b95c-ef12-41b8-9bbf-36f82ff477b6" />
+
 *This project has been created as part of the 42 curriculum by yademirk, muayna.*
 
 # Description
